@@ -1,0 +1,10 @@
+[project]
+name = "crm-to-sheets-sync"
+version = "1.0.0"
+description = "Sync Pipedrive deals into Google Sheets: scheduled incremental sync plus real-time webhooks. Demo project on fictional sample data."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+crmsync = "crmsync.cli:main"

@@ -1,0 +1,230 @@
+[
+  {
+    "id": 101,
+    "title": "Harbor Dental - new website",
+    "value": 4800,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 3,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 601,
+    "org_id": 1001,
+    "add_time": "2026-11-20T09:10:00Z",
+    "update_time": "2026-12-01T08:30:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": "2026-12-20",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 11,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21,
+        22
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 4800,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Send revised quote"
+    }
+  },
+  {
+    "id": 102,
+    "title": "Linden Bakery - online orders",
+    "value": 2500,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 2,
+    "pipeline_id": 1,
+    "owner_id": 7001,
+    "person_id": 602,
+    "org_id": 1002,
+    "add_time": "2026-11-22T13:00:00Z",
+    "update_time": "2026-12-02T10:05:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": "2027-01-15",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 12,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21,
+        24
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 2500,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Call on Friday"
+    }
+  },
+  {
+    "id": 103,
+    "title": "Kessler Logistics - CRM automation",
+    "value": 9200,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 4,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 603,
+    "org_id": 1003,
+    "add_time": "2026-11-18T07:45:00Z",
+    "update_time": "2026-12-03T15:20:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": "2026-12-15",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 13,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        23
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 9200,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Contract review"
+    }
+  },
+  {
+    "id": 104,
+    "title": "Bright Smile Ortho - SEO retainer",
+    "value": 1200,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 1,
+    "pipeline_id": 1,
+    "owner_id": 7001,
+    "person_id": 604,
+    "org_id": 1004,
+    "add_time": "2026-11-28T11:30:00Z",
+    "update_time": "2026-12-03T16:00:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": null,
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 11,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        22
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 1200,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Discovery call"
+    }
+  },
+  {
+    "id": 105,
+    "title": "Fernwood Hotel - booking site",
+    "value": 6900,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 3,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 605,
+    "org_id": 1005,
+    "add_time": "2026-11-25T10:00:00Z",
+    "update_time": "2026-12-04T09:40:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": "2027-01-31",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 14,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21,
+        23,
+        24
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 6900,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Wait for owner feedback"
+    }
+  },
+  {
+    "id": 106,
+    "title": "Atlas Fitness - lead form to CRM",
+    "value": 1800,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 2,
+    "pipeline_id": 1,
+    "owner_id": 7001,
+    "person_id": 606,
+    "org_id": 1006,
+    "add_time": "2026-12-01T08:00:00Z",
+    "update_time": "2026-12-05T12:15:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": null,
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 13,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        23
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 1800,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Send demo video"
+    }
+  },
+  {
+    "id": 107,
+    "title": "Moor & Co Accountants - website refresh",
+    "value": 3600,
+    "currency": "EUR",
+    "status": "won",
+    "stage_id": 4,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 607,
+    "org_id": 1007,
+    "add_time": "2026-11-10T09:00:00Z",
+    "update_time": "2026-12-06T17:30:00Z",
+    "close_time": "2026-12-06T17:30:00Z",
+    "won_time": "2026-12-06T17:30:00Z",
+    "lost_time": null,
+    "expected_close_date": "2026-12-10",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 12,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 3600,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Kick-off booked"
+    }
+  }
+]

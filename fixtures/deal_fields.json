@@ -1,0 +1,74 @@
+[
+  {
+    "field_code": "title",
+    "field_name": "Title",
+    "field_type": "varchar",
+    "is_custom_field": false
+  },
+  {
+    "field_code": "value",
+    "field_name": "Value",
+    "field_type": "monetary",
+    "is_custom_field": false
+  },
+  {
+    "field_code": "1b9f784d25973ad7cda18532b95b13121d316f73",
+    "field_name": "Lead source",
+    "field_type": "enum",
+    "is_custom_field": true,
+    "options": [
+      {
+        "id": 11,
+        "label": "Website form"
+      },
+      {
+        "id": 12,
+        "label": "Referral"
+      },
+      {
+        "id": 13,
+        "label": "Google Ads"
+      },
+      {
+        "id": 14,
+        "label": "Trade show"
+      }
+    ]
+  },
+  {
+    "field_code": "c3dae76127517ea78feac31b53f881e82b3588c3",
+    "field_name": "Services",
+    "field_type": "set",
+    "is_custom_field": true,
+    "options": [
+      {
+        "id": 21,
+        "label": "Website"
+      },
+      {
+        "id": 22,
+        "label": "SEO"
+      },
+      {
+        "id": 23,
+        "label": "Automation"
+      },
+      {
+        "id": 24,
+        "label": "Hosting"
+      }
+    ]
+  },
+  {
+    "field_code": "4ef054e8a46a4321ac3c373ea57edb169871b5c1",
+    "field_name": "Contract value",
+    "field_type": "monetary",
+    "is_custom_field": true
+  },
+  {
+    "field_code": "916c7a766464692c1b52efd31529a3d71ca6d00c",
+    "field_name": "Next step",
+    "field_type": "varchar",
+    "is_custom_field": true
+  }
+]

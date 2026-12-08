@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "action": "create",
+    "entity": "deal",
+    "entity_id": "108",
+    "id": "6f1c2d3e-0002-4a5b-9c8d-000000000002",
+    "timestamp": "2026-12-08T14:10:01Z",
+    "version": "2.0",
+    "attempt": 1,
+    "webhook_id": "42",
+    "company_id": "1000",
+    "host": "demo-agency.pipedrive.com"
+  },
+  "data": {
+    "id": 108,
+    "title": "-15% spring promo landing page",
+    "value": 900,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 1,
+    "pipeline_id": 1,
+    "owner_id": 7001,
+    "person_id": 608,
+    "org_id": 1008,
+    "add_time": "2026-12-08T14:10:00Z",
+    "update_time": "2026-12-08T14:10:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": null,
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 11,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 900,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Qualify budget"
+    }
+  },
+  "previous": null
+}

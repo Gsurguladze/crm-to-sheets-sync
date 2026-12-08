@@ -1,0 +1,7 @@
+.env
+*.key.json
+service-account*.json
+output/
+__pycache__/
+*.pyc
+.venv/

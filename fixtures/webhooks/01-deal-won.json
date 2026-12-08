@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "action": "change",
+    "entity": "deal",
+    "entity_id": "103",
+    "id": "6f1c2d3e-0001-4a5b-9c8d-000000000001",
+    "timestamp": "2026-12-08T14:02:01Z",
+    "version": "2.0",
+    "attempt": 1,
+    "webhook_id": "42",
+    "company_id": "1000",
+    "host": "demo-agency.pipedrive.com"
+  },
+  "data": {
+    "id": 103,
+    "title": "Kessler Logistics - CRM automation",
+    "value": 9200,
+    "currency": "EUR",
+    "status": "won",
+    "stage_id": 4,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 603,
+    "org_id": 1003,
+    "add_time": "2026-11-18T07:45:00Z",
+    "update_time": "2026-12-08T14:02:00Z",
+    "close_time": "2026-12-08T14:02:00Z",
+    "won_time": "2026-12-08T14:02:00Z",
+    "lost_time": null,
+    "expected_close_date": "2026-12-15",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 13,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        23
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 9200,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Signed - schedule kick-off"
+    }
+  },
+  "previous": {
+    "status": "open",
+    "won_time": null,
+    "close_time": null,
+    "custom_fields": {
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Contract review"
+    }
+  }
+}

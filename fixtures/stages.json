@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Qualified",
+    "pipeline_id": 1,
+    "order_nr": 1
+  },
+  {
+    "id": 2,
+    "name": "Contact made",
+    "pipeline_id": 1,
+    "order_nr": 2
+  },
+  {
+    "id": 3,
+    "name": "Proposal sent",
+    "pipeline_id": 1,
+    "order_nr": 3
+  },
+  {
+    "id": 4,
+    "name": "Negotiation",
+    "pipeline_id": 1,
+    "order_nr": 4
+  }
+]

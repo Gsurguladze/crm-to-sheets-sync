@@ -1,0 +1,36 @@
+[
+  {
+    "id": 105,
+    "title": "Fernwood Hotel - booking site",
+    "value": 7400,
+    "currency": "EUR",
+    "status": "open",
+    "stage_id": 3,
+    "pipeline_id": 1,
+    "owner_id": 7002,
+    "person_id": 605,
+    "org_id": 1005,
+    "add_time": "2026-11-25T10:00:00Z",
+    "update_time": "2026-12-08T10:12:00Z",
+    "close_time": null,
+    "won_time": null,
+    "lost_time": null,
+    "expected_close_date": "2027-01-31",
+    "is_deleted": false,
+    "probability": null,
+    "visible_to": 3,
+    "custom_fields": {
+      "1b9f784d25973ad7cda18532b95b13121d316f73": 14,
+      "c3dae76127517ea78feac31b53f881e82b3588c3": [
+        21,
+        23,
+        24
+      ],
+      "4ef054e8a46a4321ac3c373ea57edb169871b5c1": {
+        "value": 7400,
+        "currency": "EUR"
+      },
+      "916c7a766464692c1b52efd31529a3d71ca6d00c": "Owner approved, send contract"
+    }
+  }
+]

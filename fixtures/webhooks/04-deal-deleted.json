@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "action": "delete",
+    "entity": "deal",
+    "entity_id": "104",
+    "id": "6f1c2d3e-0004-4a5b-9c8d-000000000004",
+    "timestamp": "2026-12-08T14:20:00Z",
+    "version": "2.0",
+    "attempt": 1,
+    "webhook_id": "42",
+    "company_id": "1000",
+    "host": "demo-agency.pipedrive.com"
+  },
+  "data": null,
+  "previous": {
+    "id": 104,
+    "title": "Bright Smile Ortho - SEO retainer"
+  }
+}
